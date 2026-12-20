@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Project.V13.Lib/Project.V13.Lib.csproj" Id="89349637-4d30-478f-92ba-3c43a40374ab" />
+  <Project Path="Project.V13.Test/Project.V13.Test.csproj" Id="8cf59e87-044d-45c0-97ab-7ebbc1b5dbae" />
+  <Project Path="Project.V13/Project.V13.csproj" Id="bce629e4-5403-48e8-b5c0-518fa7118f2e" />
+</Solution>
