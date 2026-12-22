@@ -37,4 +37,3 @@ public class CountryService_VD
             throw new ArgumentException("Население не может быть отрицательным.");
     }
 }
-

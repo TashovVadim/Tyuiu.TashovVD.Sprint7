@@ -8,4 +8,3 @@ public class CountryStatistics_VD
     public double MaxArea { get; init; }
     public double TotalArea { get; init; }
 }
-
