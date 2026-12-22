@@ -46,4 +46,3 @@ public class CountryServiceTest_VD
         Assert.AreEqual(50000000, result.AveragePopulation, 0.1);
     }
 }
-

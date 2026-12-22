@@ -11,4 +11,3 @@ public class Country_VD
     public string MainNationality { get; set; } = "";
     public string Note { get; set; } = "";
 }
-
