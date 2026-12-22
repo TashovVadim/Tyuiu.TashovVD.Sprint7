@@ -88,11 +88,6 @@ public class FormCountry_VD : Form
         table.Controls.Add(control, 1, row);
     }
 
-    private void InitializeComponent()
-    {
-
-    }
-
     private void SaveCountry()
     {
         if (string.IsNullOrWhiteSpace(textBoxName_VD.Text) ||

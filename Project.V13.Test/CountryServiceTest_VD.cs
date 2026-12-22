@@ -34,11 +34,6 @@ public class CountryServiceTest_VD
     }
 
     [TestMethod]
-    public void Add_EmptyName_ThrowsException()
-    {
-    }
-
-    [TestMethod]
     public void Statistics_CalculatesAveragePopulation()
     {
         var countries = new List<Country_VD>
