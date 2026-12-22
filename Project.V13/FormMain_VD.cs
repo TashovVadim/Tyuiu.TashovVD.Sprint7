@@ -243,7 +243,6 @@ public partial class FormMain_VD : Form
         using var labelFont = new Font("Segoe UI", 8);
         using var axisPen = new Pen(Color.DimGray, 1);
         using var barBrush = new SolidBrush(Color.SteelBlue);
-        g.DrawString("Население стран", titleFont, Brushes.Black, 12, 8);
 
         if (countries_VD.Count == 0)
         {
@@ -269,7 +268,6 @@ public partial class FormMain_VD : Form
             g.FillRectangle(barBrush, x, y, barWidth, barHeight);
             g.DrawString(country.Name, labelFont, Brushes.Black, x - 10, bottom + 5);
         }
-        g.DrawString("Численность населения (человек)", labelFont, Brushes.DimGray, left, top - 18);
     }
 
     private void ShowGuide() =>
@@ -283,3 +281,4 @@ public partial class FormMain_VD : Form
         MessageBox.Show("Географический справочник стран мира\nВариант 13\nРазработано на C# Windows Forms (.NET 8).",
             "О программе", MessageBoxButtons.OK, MessageBoxIcon.Information);
 }
+
