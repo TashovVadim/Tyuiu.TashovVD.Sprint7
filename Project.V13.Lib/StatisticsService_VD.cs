@@ -18,4 +18,3 @@ public class StatisticsService_VD
     }
 }
 
-
