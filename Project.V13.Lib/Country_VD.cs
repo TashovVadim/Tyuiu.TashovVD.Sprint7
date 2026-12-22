@@ -12,4 +12,3 @@ public class Country_VD
     public string Note { get; set; } = "";
 }
 
-
