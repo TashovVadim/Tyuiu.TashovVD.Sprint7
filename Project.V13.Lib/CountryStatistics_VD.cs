@@ -9,3 +9,4 @@ public class CountryStatistics_VD
     public double TotalArea { get; init; }
 }
 
+
